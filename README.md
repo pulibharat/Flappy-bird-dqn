@@ -118,4 +118,4 @@ See repository owner for license terms.
 
 ## Story
 
-See [LINKEDIN_POST.md](LINKEDIN_POST.md) for the full learning journey, bugs fixed, and lessons learned.
+See [LINKEDIN_POST.md](https://www.linkedin.com/posts/puli-bharat-58040a310_reinforcementlearning-deeplearning-machinelearning-activity-7461398077728374784-sHyl?utm_source=share&utm_medium=member_android&rcm=ACoAAE8VNrABOjjRoua2Ql1Pxljvi0CuBGElZHQ) for the full learning journey, bugs fixed, and lessons learned.
